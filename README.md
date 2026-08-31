@@ -1,6 +1,10 @@
 # DIO - Trilha .NET - Fundamentos
 www.dio.me
 
+<img width="1536" height="1024" alt="file_000000009d8c820e87b3ec7df8fbfb63" src="https://github.com/user-attachments/assets/c861d39d-69de-41c0-9e59-0e0a6f192275" />
+
+
+
 ## Desafio de projeto
 Para este desafio, você precisará usar seus conhecimentos adquiridos no módulo de fundamentos, da trilha .NET da DIO.
 
